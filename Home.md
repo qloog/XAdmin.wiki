@@ -4,4 +4,5 @@ Welcome to the laravel5-backend wiki!
 
 ## composer package
 
-[laravel-datatables](https://github.com/yajra/laravel-datatables)
+- [laravel-datatables](https://github.com/yajra/laravel-datatables)
+  - demo: http://datatables.yajrabox.com/
