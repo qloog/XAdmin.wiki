@@ -6,3 +6,4 @@ Welcome to the laravel5-backend wiki!
 
 - [laravel-datatables](https://github.com/yajra/laravel-datatables)
   - demo: http://datatables.yajrabox.com/
+  - 入门教程：http://datatables.yajrabox.com/starter
