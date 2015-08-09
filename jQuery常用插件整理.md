@@ -27,6 +27,10 @@ PS:还有一个是datatable
 demo: http://daneden.github.io/animate.css/
 
 
-## 单页导航：jQuery One Page Nav Plugin
+## 单页导航
 demo: http://github.com/davist11/jQuery-One-Page-Nav
+
+## 上传插件
+github: https://github.com/blueimp/jQuery-File-Upload
+demo: http://blueimp.github.io/jQuery-File-Upload/
  
