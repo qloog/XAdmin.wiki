@@ -25,3 +25,8 @@ PS:还有一个是datatable
 
 ## css动画  
 demo: http://daneden.github.io/animate.css/
+
+
+## 单页导航：jQuery One Page Nav Plugin
+demo: http://github.com/davist11/jQuery-One-Page-Nav
+ 
