@@ -32,6 +32,6 @@ demo: http://github.com/davist11/jQuery-One-Page-Nav
 
 ## 上传插件
 github: https://github.com/blueimp/jQuery-File-Upload
-demo: http://blueimp.github.io/jQuery-File-Upload/
+demo: http://blueimp.github.io/jQuery-File-Upload/  
 PS: wiki很强大，支持多语言
  
