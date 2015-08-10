@@ -30,8 +30,15 @@ demo: http://daneden.github.io/animate.css/
 ## 单页导航
 demo: http://github.com/davist11/jQuery-One-Page-Nav
 
-## 上传插件
-github: https://github.com/blueimp/jQuery-File-Upload
+## ajax上传插件
+github: https://github.com/blueimp/jQuery-File-Upload  
 demo: http://blueimp.github.io/jQuery-File-Upload/  
-PS: wiki很强大，支持多语言
+配置项说明：https://github.com/blueimp/jQuery-File-Upload/wiki/Options  
+最小化配置说明：https://github.com/blueimp/jQuery-File-Upload/wiki/Basic-plugin    
+PS: wiki很强大，但依赖的js较多（jquery.fileupload-*.js, 有5个+）
+
+## ajaxFileUpload
+github: https://github.com/davgothic/AjaxFileUpload  
+使用说明：http://www.cnblogs.com/kissdodog/archive/2012/12/15/2819025.html  
+PS: 只需要引入一个js文件即可。
  
