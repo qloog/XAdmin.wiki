@@ -61,4 +61,12 @@ PS: 主要是做一些酷炫的动画效果。
 ## fancybox
 demo: http://fancyapps.com/fancybox/  
 PS: 弹层展示图片，支持左右点击切换、底部缩略图、顶部按钮、视频、地图等
+
+## jQuery Zoom
+demo: http://www.jacklmoore.com/zoom/  
+PS: A plugin to enlarge images on touch, click, or mouseover.
+
+## jquery.imagezoom.js
+demo: http://www.ijquery.cn/?p=489
+PS: 鼠标悬停图片放大镜特效
  
