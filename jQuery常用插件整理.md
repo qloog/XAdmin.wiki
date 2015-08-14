@@ -57,4 +57,8 @@ PS: Select2 gives you a customizable select box with support for searching, tagg
 ## zoomooz
 demo: http://jaukia.github.io/zoomooz/  
 PS: 主要是做一些酷炫的动画效果。
+
+## fancybox
+demo: http://fancyapps.com/fancybox/  
+PS: 弹层展示图片，支持左右点击切换及底部缩略图
  
