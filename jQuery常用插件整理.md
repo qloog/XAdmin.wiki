@@ -60,5 +60,5 @@ PS: 主要是做一些酷炫的动画效果。
 
 ## fancybox
 demo: http://fancyapps.com/fancybox/  
-PS: 弹层展示图片，支持左右点击切换及底部缩略图
+PS: 弹层展示图片，支持左右点击切换、底部缩略图、顶部按钮、视频、地图等
  
