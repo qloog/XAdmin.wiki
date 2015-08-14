@@ -69,4 +69,8 @@ PS: A plugin to enlarge images on touch, click, or mouseover.
 ## jquery.imagezoom.js
 demo: http://www.ijquery.cn/?p=489
 PS: 鼠标悬停图片放大镜特效
+
+## ZOOM - jQuery photo gallery plugin
+demo: http://www.xwcms.net/webAnnexImages/fileAnnex/20140406/55886/index.html  
+PS: jQuery制作zoom图片全屏放大弹出层插件。
  
