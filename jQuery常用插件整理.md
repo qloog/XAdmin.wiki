@@ -53,4 +53,8 @@ WebUploader是由Baidu WebFE(FEX)团队开发的一个简单的以HTML5为主，
 github: https://github.com/select2/select2  
 官网： https://select2.github.io/  
 PS: Select2 gives you a customizable select box with support for searching, tagging, remote data sets, infinite scrolling, and many other highly used options.
+
+## zoomooz
+demo: http://jaukia.github.io/zoomooz/  
+PS: 主要是做一些酷炫的动画效果。
  
