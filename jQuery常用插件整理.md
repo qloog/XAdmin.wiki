@@ -73,4 +73,10 @@ PS: 鼠标悬停图片放大镜特效
 ## ZOOM - jQuery photo gallery plugin
 demo: http://www.xwcms.net/webAnnexImages/fileAnnex/20140406/55886/index.html  
 PS: jQuery制作zoom图片全屏放大弹出层插件。
+
+## 表格插件：Bootstrap Table
+github: https://github.com/wenzhixin/bootstrap-table-examples  
+demo: http://issues.wenzhixin.net.cn/bootstrap-table/  
+官网：http://bootstrap-table.wenzhixin.net.cn/
+
  
