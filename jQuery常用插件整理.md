@@ -79,4 +79,8 @@ github: https://github.com/wenzhixin/bootstrap-table-examples
 demo: http://issues.wenzhixin.net.cn/bootstrap-table/  
 官网：http://bootstrap-table.wenzhixin.net.cn/
 
+## 经典的网页对话框组件
+github: https://github.com/aui/artDialog  
+demo:  http://aui.github.io/artDialog/  
+
  
