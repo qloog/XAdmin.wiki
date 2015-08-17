@@ -84,13 +84,14 @@ github: https://github.com/aui/artDialog
 demo:  http://aui.github.io/artDialog/  
 
 ## 表单校验插件 validate
+github: https://github.com/jzaefferer/jquery-validation  
 文档： http://jqueryvalidation.org/validate  
 PS:   
-jquery.validate.min.js  主文件
+jquery.validate.min.js  主文件  
 additional-methods.min.js  额外添加的一些验证方法
 
 ## Form 插件
-官网： http://jquery.malsup.com/form/
+官网： http://jquery.malsup.com/form/  
 使用案例： http://www.cnblogs.com/heyuquan/p/form-plug-async-submit.html  
 
  
