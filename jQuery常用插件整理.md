@@ -86,7 +86,7 @@ demo:  http://aui.github.io/artDialog/
 ## 表单校验插件 validate
 github: https://github.com/jzaefferer/jquery-validation  
 文档： http://jqueryvalidation.org/validate  
-demo：http://jqueryvalidation.org/files/demo/
+demo：http://jqueryvalidation.org/files/demo/  
 PS:   
 jquery.validate.min.js  主文件  
 additional-methods.min.js  额外添加的一些验证方法
