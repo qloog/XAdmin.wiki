@@ -99,6 +99,10 @@ additional-methods.min.js  额外添加的一些验证方法
 
 ## React插件
 
+### react-bootstrap
+Github: https://github.com/react-bootstrap/react-bootstrap
+demo: http://react-bootstrap.github.io/
+
 ### react-bootstrap-table
 Github: https://github.com/AllenFang/react-bootstrap-table
 DEMO: http://allenfang.github.io/react-bootstrap-table/example.html 
