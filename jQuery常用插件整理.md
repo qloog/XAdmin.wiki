@@ -106,3 +106,7 @@ demo: http://react-bootstrap.github.io/
 ### react-bootstrap-table
 Github: https://github.com/AllenFang/react-bootstrap-table  
 DEMO: http://allenfang.github.io/react-bootstrap-table/example.html 
+
+### fixed-data-table  
+Github: https://github.com/facebook/fixed-data-table  
+DEMO: http://facebook.github.io/fixed-data-table/
