@@ -97,6 +97,10 @@ additional-methods.min.js  额外添加的一些验证方法
 官网： http://jquery.malsup.com/form/  
 使用案例： http://www.cnblogs.com/heyuquan/p/form-plug-async-submit.html  
 
+### notifications 库 toastr
+Github: https://github.com/CodeSeven/toastr  
+DEMO: http://codeseven.github.io/toastr/demo.html
+
 ## React插件
 
 ### react-bootstrap (基于 react 0.14.x)
