@@ -21,7 +21,7 @@ demo: http://www.fullavatareditor.com/demo.html
 
 ### 表格插件jqGrid  
 blog: http://www.trirand.com/blog/?page_id=5  
-demo: http://www.guriddo.net/demo/bootstrap/
+demo: http://www.guriddo.net/demo/bootstrap/  
 more: http://www.guriddo.net/demo/demos/jqgrid/  
 PS:还有一个是datatable  
     
