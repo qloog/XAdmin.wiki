@@ -102,6 +102,9 @@ additional-methods.min.js  额外添加的一些验证方法
 Github: https://github.com/CodeSeven/toastr  
 DEMO: http://codeseven.github.io/toastr/demo.html
 
+### Layer 一个可以让你想到即可做到的javascript弹窗（层）解决方案
+官网：http://layer.layui.com/  
+
 ## React插件
 
 ### react-bootstrap (基于 react 0.14.x)
